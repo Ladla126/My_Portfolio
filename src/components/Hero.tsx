@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Github, Linkedin, Copy, Download } from 'lucide-react';
-import profileImg from '../assets/images/Gemini_Generated_Image_kha3phkha3phkha3 (1).png';
+import profileImg from '../assets/images/profile.png';
 import cvFile from '../assets/Pi7_Tool_Omar Zahid CV.pdf';
 
 const Hero = () => {
